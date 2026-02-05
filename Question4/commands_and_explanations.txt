@@ -1,0 +1,17 @@
+Command: nano emails.txt
+Explanation: I created an input file containing both valid and invalid email addresses for testing.
+
+Command: nano emailcleaner.sh
+Explanation: I wrote a script that separates valid and invalid email addresses using grep and regular expressions.
+
+Command: chmod +x emailcleaner.sh
+Explanation: I gave execute permission so the script can be run directly.
+
+Command: ./emailcleaner.sh
+Explanation: The script processed the email list and created valid.txt and invalid.txt files.
+
+Command: cat valid.txt
+Explanation: This command displays the list of valid email addresses with duplicates removed.
+
+Command: cat invalid.txt
+Explanation: This command displays email addresses that do not match the required format.

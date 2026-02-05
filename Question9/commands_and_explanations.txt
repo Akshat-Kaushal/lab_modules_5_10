@@ -1,0 +1,8 @@
+Command: nano zombie_prevent.c
+Explanation: I wrote a C program that creates child processes using fork().
+
+Command: gcc zombie_prevent.c -o zombie_prevent
+Explanation: This command compiles the C program into an executable file.
+
+Command: ./zombie_prevent
+Explanation: The parent process waits for each child to exit, preventing zombie processes.

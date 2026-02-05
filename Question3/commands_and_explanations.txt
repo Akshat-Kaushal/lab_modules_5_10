@@ -1,0 +1,11 @@
+Command: nano marks.txt
+Explanation: I created the marks.txt file containing roll number, student name, and marks for three subjects, which is used as input for the script.
+
+Command: nano validate_results.sh
+Explanation: I wrote a shell script that reads each student’s marks, checks pass/fail conditions using loops and conditionals, and categorizes students accordingly.
+
+Command: chmod +x validate_results.sh
+Explanation: This command gives execute permission to the script so it can be run directly from the terminal.
+
+Command: ./validate_results.sh
+Explanation: The script was executed and it printed students who failed in exactly one subject, students who passed all subjects, and the count for each category.

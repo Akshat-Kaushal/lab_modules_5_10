@@ -1,0 +1,11 @@
+Command: mkdir dirA dirB
+Explanation: I created two directories to compare their contents.
+
+Command: nano sync.sh
+Explanation: I wrote a script that compares files in dirA and dirB and checks if common files have the same content.
+
+Command: chmod +x sync.sh
+Explanation: This command allows the script to be executed.
+
+Command: ./sync.sh
+Explanation: The script displayed files unique to each directory and compared the contents of common files.

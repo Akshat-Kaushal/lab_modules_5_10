@@ -1,0 +1,11 @@
+Command: nano input.txt
+Explanation: I created a text file to analyze word statistics.
+
+Command: nano metrics.sh
+Explanation: I wrote a script that calculates longest, shortest, average word length, and unique word count.
+
+Command: chmod +x metrics.sh
+Explanation: This command gives execute permission to the script.
+
+Command: ./metrics.sh
+Explanation: The script analyzed the text file and displayed the required word metrics.

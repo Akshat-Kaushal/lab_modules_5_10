@@ -1,0 +1,14 @@
+Command: nano system.log
+Explanation: I created a sample log file with INFO, WARNING, and ERROR entries so the script can be tested.
+
+Command: nano logsummary.sh
+Explanation: I wrote a script that validates the log file, counts message types, finds the latest ERROR, and writes a report.
+
+Command: chmod +x logsummary.sh
+Explanation: I gave execute permission so I can run the script directly.
+
+Command: ./logsummary.sh system.log
+Explanation: The script processed the log file and printed counts and the most recent ERROR message.
+
+Command: cat logsummary_$(date +%Y-%m-%d).txt
+Explanation: I displayed the report file to confirm it was created and contains the correct summary.

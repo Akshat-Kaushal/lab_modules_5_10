@@ -1,0 +1,20 @@
+Command: nano analyze.sh
+Explanation: I created the analyze.sh script file and wrote the code that checks if the given argument is a file or directory.
+
+Command: nano sample.txt
+Explanation: I created a sample text file so I could test the script’s file analysis feature.
+
+Command: chmod +x analyze.sh
+Explanation: I gave executable permissions so the script can run using ./analyze.sh.
+
+Command: ./analyze.sh sample.txt
+Explanation: The script recognized sample.txt as a file and wc showed the line, word, and character counts.
+
+Command: ./analyze.sh .
+Explanation: The script recognized '.' as a directory and counted total files and .txt files inside it.
+
+Command: ./analyze.sh
+Explanation: The script showed an error because it requires exactly one command-line argument.
+
+Command: ./analyze.sh doesnotexist
+Explanation: The script showed an error because the path does not exist.

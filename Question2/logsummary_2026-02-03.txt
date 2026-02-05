@@ -1,0 +1,10 @@
+Log Summary Report - 2026-02-03
+Log file: system.log
+-----------------------------------
+Total log entries: 4
+INFO count: 1
+WARNING count: 1
+ERROR count: 2
+-----------------------------------
+Most recent ERROR:
+2025-01-12 10:17:10 ERROR Network timeout

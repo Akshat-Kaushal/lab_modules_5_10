@@ -1,0 +1,11 @@
+Command: nano text.txt
+Explanation: I created a text file containing words to classify based on vowel and consonant patterns.
+
+Command: nano patterns.sh
+Explanation: I wrote a script that separates words into vowel-only, consonant-only, and mixed categories.
+
+Command: chmod +x patterns.sh
+Explanation: This command makes the script executable.
+
+Command: ./patterns.sh text.txt
+Explanation: The script processed the input file and generated vowels.txt, consonants.txt, and mixed.txt.

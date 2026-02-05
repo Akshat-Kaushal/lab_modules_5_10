@@ -1,0 +1,8 @@
+Command: nano signal_demo.c
+Explanation: I wrote a C program where the parent handles SIGTERM and SIGINT signals.
+
+Command: gcc signal_demo.c -o signal_demo
+Explanation: This compiles the signal handling program using gcc.
+
+Command: ./signal_demo
+Explanation: Child processes send signals to the parent, and the parent handles them and exits gracefully.

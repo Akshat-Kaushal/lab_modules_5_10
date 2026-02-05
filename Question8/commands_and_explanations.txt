@@ -1,0 +1,8 @@
+Command: nano bg_move.sh
+Explanation: I created a script that moves files to a backup directory using background processes.
+
+Command: chmod +x bg_move.sh
+Explanation: This gives execute permission to the script.
+
+Command: ./bg_move.sh testdir
+Explanation: The script moved each file in the background and displayed the PID for each process.
